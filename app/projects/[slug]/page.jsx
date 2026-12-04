@@ -61,13 +61,30 @@ export default async function CaseStudy({ params }) {
           </a>
         )}
       </header>
-      <Preview
-        src={p.image}
-        alt={`${p.title} ${p.placeholder ? "illustrative preview" : "preview"}`}
-        caption={
-          p.placeholder ? "Illustrative preview — not actual software" : null
-        }
-      />
+      {p.video ? (
+        <section className="my-7">
+          {/* <h2 className={heading}>Walkthrough</h2> */}
+          <video
+            className="mb-1.5 mt-3 w-full rounded-[5px] border border-line bg-panel"
+            autoPlay
+            loop
+            playsInline
+            preload="metadata"
+            poster={p.image}
+            src={p.video}
+            aria-label={`${p.title} walkthrough`}
+          />
+        </section>
+      ) : (
+        <Preview
+          src={p.image}
+          alt={`${p.title} ${p.placeholder ? "illustrative preview" : "preview"}`}
+          caption={
+            p.placeholder ? "Illustrative preview — not actual software" : null
+          }
+        />
+      )}
+
       <section className="my-7">
         <h2 className={heading}>Overview</h2>
         <p className="text-muted">
@@ -114,23 +131,9 @@ export default async function CaseStudy({ params }) {
           caption={p.placeholder ? "Illustrative workflow preview" : null}
         />
       ))} */}
-      {p.video && (
-        <section className="my-7">
-          <h2 className={heading}>Walkthrough</h2>
-          <video
-            className="mb-1.5 mt-3 w-full rounded-[5px] border border-line bg-panel"
-            autoPlay
-            loop
-            playsInline
-            preload="metadata"
-            poster={p.image}
-            src={p.video}
-            aria-label={`${p.title} walkthrough`}
-          />
-        </section>
-      )}
+
       {p.tech_stack.length > 0 && (
-        <p className="border-t border-line pt-4 text-[13px] text-muted">
+        <p className="text-[13px] text-muted">
           <span className="mr-2 text-neutral-100">Built with</span>
           {p.tech_stack.join(" · ")}
         </p>

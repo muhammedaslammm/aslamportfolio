@@ -33,11 +33,6 @@ export default function ProjectCard({
           unoptimized
           className="object-contain transition-transform duration-300 motion-safe:group-hover:scale-[1.025]"
         />
-        {p.placeholder && (
-          <span className="absolute bottom-2 left-2 bg-page/95 px-2 py-1 font-mono text-[10px] text-neutral-200">
-            Illustrative preview
-          </span>
-        )}
       </Link>
       <div
         className={
