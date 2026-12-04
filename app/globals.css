@@ -1,0 +1,29 @@
+@import "tailwindcss";
+:root {
+  color-scheme: dark;
+}
+@theme {
+  --color-page: #080808;
+  --color-panel: #111111;
+  --color-line: #292929;
+  --color-muted: #a5a5a5;
+}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+  body {
+    @apply bg-page text-neutral-100 font-sans text-[15px] leading-relaxed antialiased;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

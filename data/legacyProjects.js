@@ -1,0 +1,92 @@
+const projects = [
+  {
+    id: 1,
+    title: "Gardenia Convention Center Website",
+    slug: "gardenia-convention-center-website",
+    description:
+      "A modern, responsive website featuring an intuitive user interface, dynamic gallery, career opportunities, online enquiries and real-time venue availability checks through backend integration.",
+    image: "/projects/gardenia-web/gardenia-web-1.webp",
+    tech_stack: [
+      "ReactJS",
+      "TailwindCSS",
+      "Nodejs",
+      "ExpressJS",
+      "JWT",
+      "MongoDB",
+    ],
+    freelance: true,
+    github: null,
+    public: "https://www.gardeniaconventioncenter.in/",
+    featured: true,
+  },
+  {
+    id: 2,
+    title: "Fortune FBM Building Materials",
+    slug: "fortune-ecom",
+    description:
+      "A prototype eCommerce admin panel for online stores with dynamic product creation using category-based attributes. Supports full CRUD for products, categories, brands, attributes, and users.",
+    image: "/projects/fortune/fortune-1.webp",
+    tech_stack: [
+      "NodeJS",
+      "TailwindCSS",
+      "NodeJS",
+      "ExpressJS",
+      "JWT",
+      "MongoDB",
+      "Cloudinary",
+    ],
+    freelance: false,
+    github: "https://github.com/BizdataTech/prototype_main_frontend",
+    public: null,
+    featured: true,
+  },
+  {
+    id: 3,
+    title: "Spare Parts Ecommerce Application",
+    slug: "spare-parts-ecom",
+    description:
+      "Spare parts eCommerce app with vehicle-based product mapping and genuine/OEM/aftermarket linking. Includes full CRUD, order management, and client features like search, cart, wishlist, checkout, and order tracking.",
+    image: "/projects/spare-parts/spare-parts.webp",
+    tech_stack: [
+      "NodeJS",
+      "TailwindCSS",
+      "NodeJS",
+      "ExpressJS",
+      "JWT",
+      "MongoDB",
+      "Cloudinary",
+    ],
+    freelance: false,
+    github: "https://github.com/BizdataTech/sparepart_frontend",
+    public: null,
+    featured: true,
+  },
+  {
+    id: 4,
+    title: "Elara Health AI Website",
+    slug: "elara-health-ai-website",
+    description:
+      "A static website for a healthcare startup showcasing the problem, proposed solution, and how the product works. Focused on clear communication and a clean, user-friendly UI.",
+    image: "/projects/elara/elara.webp",
+    tech_stack: ["ReactJS", "TailwindCSS"],
+    freelance: true,
+    github: null,
+    public: "https://elarahealthai.vercel.app/",
+    featured: false,
+  },
+  {
+    id: 5,
+    title: "Total Solutions General Trading Website",
+    slug: "total-solutions-website",
+    description:
+      "A static multi-page website featuring multiple sections with a clean and visually appealing UI. Focused on structured layout, smooth navigation, and attractive design.",
+    image: "/projects/totalsolutions/totalsolutions.webp",
+    tech_stack: ["NextJS", "TailwindCSS"],
+    freelance: false,
+    github: null,
+    public: "https://totalsolutions.vercel.app/",
+    featured: false,
+  },
+];
+
+export default projects;
